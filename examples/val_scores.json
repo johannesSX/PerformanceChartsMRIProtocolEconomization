@@ -1,0 +1,544 @@
+{
+  "studies": [
+    {
+      "study_id": "nl_059",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.4196,
+        "T2": 0.2926,
+        "FLAIR": 0.2118,
+        "SWI": 0.2567
+      }
+    },
+    {
+      "study_id": "nl_009",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.4297,
+        "T2": 0.2037,
+        "FLAIR": 0.4517,
+        "SWI": 0.2297
+      }
+    },
+    {
+      "study_id": "nl_001",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.3347,
+        "T2": 0.1703,
+        "FLAIR": 0.3899,
+        "SWI": 0.3179
+      }
+    },
+    {
+      "study_id": "nl_065",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.5308,
+        "T2": 0.1821,
+        "FLAIR": 0.302,
+        "SWI": 0.4014
+      }
+    },
+    {
+      "study_id": "l_032",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.4909,
+        "T2": 0.4794,
+        "FLAIR": 0.7251,
+        "SWI": 0.3271
+      }
+    },
+    {
+      "study_id": "nl_015",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.5212,
+        "T2": 0.3387,
+        "FLAIR": 0.1792,
+        "SWI": 0.2862
+      }
+    },
+    {
+      "study_id": "nl_062",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.3021,
+        "T2": 0.2607,
+        "FLAIR": 0.2691,
+        "SWI": 0.5333
+      }
+    },
+    {
+      "study_id": "nl_067",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.3415,
+        "T2": 0.3376,
+        "FLAIR": 0.3914,
+        "SWI": 0.2576
+      }
+    },
+    {
+      "study_id": "l_015",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.6364,
+        "T2": 0.4759,
+        "FLAIR": 0.7166,
+        "SWI": 0.6175
+      }
+    },
+    {
+      "study_id": "nl_026",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.3319,
+        "T2": 0.5208,
+        "FLAIR": 0.448,
+        "SWI": 0.4327
+      }
+    },
+    {
+      "study_id": "l_014",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.6571,
+        "T2": 0.9266,
+        "FLAIR": 0.4511,
+        "SWI": 0.6379
+      }
+    },
+    {
+      "study_id": "l_037",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.6019,
+        "T2": 0.2914,
+        "FLAIR": 0.7485,
+        "SWI": 0.7176
+      }
+    },
+    {
+      "study_id": "nl_030",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.3617,
+        "T2": 0.201,
+        "FLAIR": 0.3764,
+        "SWI": 0.2048
+      }
+    },
+    {
+      "study_id": "nl_032",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.5139,
+        "T2": 0.1936,
+        "FLAIR": 0.3353,
+        "SWI": 0.3888
+      }
+    },
+    {
+      "study_id": "nl_068",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.2031,
+        "T2": 0.1072,
+        "FLAIR": 0.3895,
+        "SWI": 0.3944
+      }
+    },
+    {
+      "study_id": "nl_044",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.4545,
+        "T2": 0.4229,
+        "FLAIR": 0.2306,
+        "SWI": 0.4122
+      }
+    },
+    {
+      "study_id": "nl_060",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.2112,
+        "T2": 0.4272,
+        "FLAIR": 0.0725,
+        "SWI": 0.31
+      }
+    },
+    {
+      "study_id": "l_012",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.7159,
+        "T2": 0.2596,
+        "FLAIR": 0.6528,
+        "SWI": 0.4684
+      }
+    },
+    {
+      "study_id": "l_010",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.9246,
+        "T2": 0.23,
+        "FLAIR": 0.7385,
+        "SWI": 0.2551
+      }
+    },
+    {
+      "study_id": "nl_050",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.6189,
+        "T2": 0.2969,
+        "FLAIR": 0.3921,
+        "SWI": 0.2911
+      }
+    },
+    {
+      "study_id": "nl_047",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.398,
+        "T2": 0.4718,
+        "FLAIR": 0.2645,
+        "SWI": 0.3957
+      }
+    },
+    {
+      "study_id": "nl_063",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.4693,
+        "T2": 0.4085,
+        "FLAIR": 0.7496,
+        "SWI": 0.3461
+      }
+    },
+    {
+      "study_id": "l_000",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.5755,
+        "T2": 0.481,
+        "FLAIR": 0.5063,
+        "SWI": 0.4947
+      }
+    },
+    {
+      "study_id": "nl_042",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.3642,
+        "T2": 0.4123,
+        "FLAIR": 0.4935,
+        "SWI": 0.2885
+      }
+    },
+    {
+      "study_id": "l_004",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.5775,
+        "T2": 0.611,
+        "FLAIR": 0.932,
+        "SWI": 0.7698
+      }
+    },
+    {
+      "study_id": "l_009",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.3915,
+        "T2": 0.7391,
+        "FLAIR": 0.8342,
+        "SWI": 0.9426
+      }
+    },
+    {
+      "study_id": "nl_061",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.404,
+        "T2": 0.5326,
+        "FLAIR": 0.3586,
+        "SWI": 0.4702
+      }
+    },
+    {
+      "study_id": "nl_008",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.0356,
+        "T2": 0.2772,
+        "FLAIR": 0.2401,
+        "SWI": 0.4551
+      }
+    },
+    {
+      "study_id": "nl_021",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.2819,
+        "T2": 0.3999,
+        "FLAIR": 0.4932,
+        "SWI": 0.3478
+      }
+    },
+    {
+      "study_id": "nl_037",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.3813,
+        "T2": 0.4489,
+        "FLAIR": 0.5238,
+        "SWI": 0.3447
+      }
+    },
+    {
+      "study_id": "nl_066",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.444,
+        "T2": 0.1882,
+        "FLAIR": 0.0793,
+        "SWI": 0.1212
+      }
+    },
+    {
+      "study_id": "nl_033",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.5595,
+        "T2": 0.1483,
+        "FLAIR": 0.4689,
+        "SWI": 0.421
+      }
+    },
+    {
+      "study_id": "nl_010",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.3397,
+        "T2": 0.3147,
+        "FLAIR": 0.3637,
+        "SWI": 0.4482
+      }
+    },
+    {
+      "study_id": "nl_056",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.4988,
+        "T2": 0.4059,
+        "FLAIR": 0.1152,
+        "SWI": 0.3458
+      }
+    },
+    {
+      "study_id": "nl_055",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.5048,
+        "T2": 0.3192,
+        "FLAIR": 0.1577,
+        "SWI": 0.2978
+      }
+    },
+    {
+      "study_id": "l_030",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.4833,
+        "T2": 0.6444,
+        "FLAIR": 0.2182,
+        "SWI": 0.6649
+      }
+    },
+    {
+      "study_id": "nl_052",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.0974,
+        "T2": 0.5903,
+        "FLAIR": 0.33,
+        "SWI": 0.5591
+      }
+    },
+    {
+      "study_id": "nl_006",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.4548,
+        "T2": 0.3211,
+        "FLAIR": 0.3952,
+        "SWI": 0.3798
+      }
+    },
+    {
+      "study_id": "nl_041",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.3792,
+        "T2": 0.3145,
+        "FLAIR": 0.3634,
+        "SWI": 0.5279
+      }
+    },
+    {
+      "study_id": "nl_058",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.2012,
+        "T2": 0.2488,
+        "FLAIR": 0.3556,
+        "SWI": 0.4104
+      }
+    },
+    {
+      "study_id": "nl_049",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.3133,
+        "T2": 0.338,
+        "FLAIR": 0.5782,
+        "SWI": 0.349
+      }
+    },
+    {
+      "study_id": "l_036",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.4655,
+        "T2": 0.6048,
+        "FLAIR": 0.5894,
+        "SWI": 0.5842
+      }
+    },
+    {
+      "study_id": "l_008",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.6002,
+        "T2": 0.6838,
+        "FLAIR": 0.6703,
+        "SWI": 0.233
+      }
+    },
+    {
+      "study_id": "l_021",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.4228,
+        "T2": 0.7558,
+        "FLAIR": 0.5916,
+        "SWI": 0.8826
+      }
+    },
+    {
+      "study_id": "l_027",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.8519,
+        "T2": 0.5009,
+        "FLAIR": 0.8039,
+        "SWI": 0.4573
+      }
+    },
+    {
+      "study_id": "nl_036",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.2767,
+        "T2": 0.3884,
+        "FLAIR": 0.1617,
+        "SWI": 0.3025
+      }
+    },
+    {
+      "study_id": "nl_023",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.3828,
+        "T2": 0.2287,
+        "FLAIR": 0.4584,
+        "SWI": 0.3957
+      }
+    },
+    {
+      "study_id": "nl_039",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.266,
+        "T2": 0.486,
+        "FLAIR": 0.3605,
+        "SWI": 0.434
+      }
+    },
+    {
+      "study_id": "nl_040",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.5029,
+        "T2": 0.4231,
+        "FLAIR": 0.3844,
+        "SWI": 0.6083
+      }
+    },
+    {
+      "study_id": "nl_018",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.4244,
+        "T2": 0.2769,
+        "FLAIR": 0.2826,
+        "SWI": 0.2502
+      }
+    },
+    {
+      "study_id": "l_013",
+      "is_lesional": true,
+      "scores": {
+        "T1": 0.62,
+        "T2": 0.5163,
+        "FLAIR": 0.8472,
+        "SWI": 0.3438
+      }
+    },
+    {
+      "study_id": "nl_005",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.4138,
+        "T2": 0.1756,
+        "FLAIR": 0.3125,
+        "SWI": 0.4088
+      }
+    },
+    {
+      "study_id": "nl_024",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.4972,
+        "T2": 0.3464,
+        "FLAIR": 0.5844,
+        "SWI": 0.3069
+      }
+    },
+    {
+      "study_id": "nl_007",
+      "is_lesional": false,
+      "scores": {
+        "T1": 0.4439,
+        "T2": 0.2164,
+        "FLAIR": 0.4182,
+        "SWI": 0.1683
+      }
+    }
+  ]
+}
